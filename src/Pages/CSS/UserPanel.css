@@ -1,0 +1,675 @@
+/* User Panel Container */
+.user-panel {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.user-panel-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* User Header */
+.user-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-info {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.user-avatar {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    border: 3px solid white;
+}
+
+.user-details h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.user-details p {
+    margin: 8px 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.admin-badge {
+    display: inline-block;
+    background: #ffd700;
+    color: #333;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.logout-btn {
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 2px solid white;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: white;
+    color: #667eea;
+}
+
+/* Tab Navigation */
+.tab-navigation {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid #e0e0e0;
+    background: #fafafa;
+}
+
+.tab-btn {
+    padding: 16px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+    background: #f0f0f0;
+}
+
+.tab-btn.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+}
+
+/* Tab Content */
+.tab-content {
+    padding: 40px;
+    min-height: 500px;
+}
+
+.tab-pane h3 {
+    color: #171717;
+    font-size: 24px;
+    margin: 0 0 30px;
+}
+
+/* Profile View */
+.profile-view {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.profile-item {
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.profile-item label {
+    display: block;
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.profile-item p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.edit-btn {
+    grid-column: 1 / -1;
+    padding: 12px 24px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.edit-btn:hover {
+    background: #5568d3;
+}
+
+/* Profile Edit */
+.profile-edit {
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.1);
+}
+
+.form-group input:disabled {
+    background: #f5f5f5;
+    cursor: not-allowed;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.save-btn, .enable-btn {
+    padding: 12px 24px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.save-btn:hover, .enable-btn:hover {
+    background: #5568d3;
+}
+
+.cancel-btn {
+    padding: 12px 24px;
+    background: #e0e0e0;
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.cancel-btn:hover {
+    background: #d0d0d0;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+}
+
+.empty-state p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.empty-state button {
+    padding: 12px 24px;
+    background: #ff4141;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Orders List */
+.orders-list {
+    display: grid;
+    gap: 16px;
+}
+
+.order-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.order-item:hover {
+    border-color: #667eea;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.1);
+}
+
+.order-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.order-id {
+    font-weight: 600;
+    color: #333;
+}
+
+.order-date {
+    font-size: 12px;
+    color: #999;
+}
+
+.order-status {
+    background: #e7ffee;
+    color: #0f8a2c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.order-item-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.order-amount {
+    font-weight: 600;
+    color: #ff4141;
+}
+
+/* Addresses */
+.addresses-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.addresses-header h3 {
+    margin: 0;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.add-btn:hover {
+    background: #5568d3;
+}
+
+/* Address Form */
+.address-form {
+    background: #f9f9f9;
+    padding: 24px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 2px dashed #ddd;
+}
+
+.address-form h4 {
+    margin: 0 0 20px;
+    color: #333;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.form-grid input,
+.form-grid select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-grid input:focus,
+.form-grid select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.1);
+}
+
+/* Addresses List */
+.addresses-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.address-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    position: relative;
+}
+
+.address-badge {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.address-name {
+    margin: 0 0 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+.address-text {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.address-card .delete-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    background: #ffe0e0;
+    color: #b42318;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.address-card .delete-btn:hover {
+    background: #ffcccc;
+}
+
+.addresses-list .empty {
+    text-align: center;
+    grid-column: 1 / -1;
+    padding: 40px;
+    color: #999;
+}
+
+/* Settings */
+.settings-list {
+    display: grid;
+    gap: 20px;
+}
+
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.setting-item.danger {
+    border-color: #ffe0e0;
+    background: #fff9f9;
+}
+
+.setting-info h4 {
+    margin: 0 0 6px;
+    color: #333;
+    font-size: 16px;
+}
+
+.setting-info p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.setting-item input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.delete-account-btn {
+    padding: 10px 20px;
+    background: #ff4141;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.delete-account-btn:hover {
+    background: #e63a3a;
+}
+
+.not-logged-in {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.not-logged-in p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.not-logged-in button {
+    padding: 12px 24px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .profile-view {
+        grid-template-columns: 1fr;
+    }
+
+    .addresses-list {
+        grid-template-columns: 1fr;
+    }
+
+    .user-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logout-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .user-panel {
+        padding: 20px 10px;
+    }
+
+    .user-panel-container {
+        border-radius: 12px;
+    }
+
+    .tab-navigation {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tab-content {
+        padding: 20px;
+    }
+
+    .user-header {
+        padding: 24px;
+    }
+
+    .user-avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
+    }
+
+    .user-details h2 {
+        font-size: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .setting-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .user-panel {
+        padding: 16px 8px;
+    }
+
+    .user-header {
+        padding: 20px;
+    }
+
+    .user-info {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .user-details h2 {
+        font-size: 18px;
+    }
+
+    .user-details p {
+        font-size: 12px;
+    }
+
+    .logout-btn {
+        width: 100%;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .tab-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .tab-btn {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .tab-content {
+        padding: 16px;
+        min-height: 300px;
+    }
+
+    .tab-pane h3 {
+        font-size: 18px;
+    }
+
+    .profile-item {
+        padding: 12px;
+    }
+
+    .profile-item label {
+        font-size: 11px;
+    }
+
+    .order-item {
+        padding: 12px;
+    }
+
+    .order-item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .order-date {
+        font-size: 11px;
+    }
+
+    .address-card {
+        padding: 12px;
+    }
+
+    .setting-item {
+        padding: 12px;
+    }
+
+    .setting-info h4 {
+        font-size: 14px;
+    }
+
+    .setting-info p {
+        font-size: 11px;
+    }
+}

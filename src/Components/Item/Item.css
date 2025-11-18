@@ -1,0 +1,66 @@
+.item {
+  width: 350px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item p {
+  margin: 6px 0px;
+}
+
+.item-prices {
+  display: flex;
+  gap: 20px;
+}
+
+.item-price-new {
+  color: #374151;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.item-price-old {
+  color: #8c8c8c;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.item:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .item {
+    width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .item {
+    width: 220px;
+  }
+
+  .item-price-new {
+    font-size: 16px;
+  }
+
+  .item-price-old {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .item {
+    width: 100%;
+    max-width: 180px;
+  }
+
+  .item-price-new {
+    font-size: 14px;
+  }
+
+  .item-price-old {
+    font-size: 14px;
+  }
+}

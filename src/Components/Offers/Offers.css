@@ -1,0 +1,126 @@
+.offers{
+    width: 65%;
+    height: 60vh;
+    display: flex;
+    margin: auto;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    box-sizing: border-box;
+}
+
+.offers-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.offers-left h1{
+    color: #171717;
+    font-size: 80px;
+    font-weight: 600;
+}
+
+.offers-left p{
+    color: #171717;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.offers-left button{
+    width: 282px;
+    height: 70px;
+    border-radius: 35px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.offers-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 50px;
+}
+
+.offers-right img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+    .offers {
+        width: 80%;
+        height: auto;
+        padding: 40px 60px;
+        flex-direction: column;
+    }
+
+    .offers-left h1 {
+        font-size: 50px;
+    }
+
+    .offers-right {
+        padding-top: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .offers {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .offers-left h1 {
+        font-size: 40px;
+    }
+
+    .offers-left p {
+        font-size: 18px;
+    }
+
+    .offers-left button {
+        width: 220px;
+        height: 52px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .offers {
+        width: 95%;
+        padding: 20px 16px;
+        margin-bottom: 80px;
+    }
+
+    .offers-left h1 {
+        font-size: 28px;
+    }
+
+    .offers-left p {
+        font-size: 14px;
+    }
+
+    .offers-left button {
+        width: 100%;
+        max-width: 200px;
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .offers-right {
+        padding-top: 20px;
+    }
+
+    .offers-right img {
+        width: 100%;
+        max-width: 250px;
+    }
+}

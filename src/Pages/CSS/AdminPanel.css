@@ -1,0 +1,263 @@
+.admin-panel {
+    max-width: 1100px;
+    margin: 40px auto 80px;
+    padding: 0 24px;
+}
+
+.admin-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.admin-kicker {
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ff4141;
+    margin-bottom: 8px;
+}
+
+.admin-subtitle {
+    color: #626262;
+    max-width: 480px;
+}
+
+.admin-clear {
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1px solid #dcdcdc;
+    background: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.admin-clear:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.admin-card {
+    background: #fff6f6;
+    border: 1px solid #ffe0e0;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.admin-card .label {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #818181;
+    margin-bottom: 12px;
+}
+
+.admin-card .value {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.admin-card .muted {
+    color: #818181;
+    margin-top: 8px;
+}
+
+.admin-users,
+.admin-activity {
+    background: white;
+    border: 1px solid #f2f2f2;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    color: #626262;
+}
+
+.admin-table {
+    width: 100%;
+}
+
+.admin-table-head,
+.admin-table-row {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1.5fr;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.admin-table-head {
+    font-weight: 600;
+    color: #626262;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.admin-table-row span {
+    display: block;
+}
+
+.role {
+    text-transform: capitalize;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    width: fit-content;
+    font-size: 14px;
+}
+
+.role-admin {
+    background: #ffe5e5;
+    color: #b42318;
+}
+
+.role-user {
+    background: #e5f8ff;
+    color: #107ab0;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.activity-item {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 12px 16px;
+    border: 1px solid #f4f4f4;
+    border-radius: 12px;
+}
+
+.badge {
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 6px 12px;
+    border-radius: 999px;
+}
+
+.badge-login {
+    background: #e5f8ff;
+    color: #107ab0;
+}
+
+.badge-register {
+    background: #e7ffee;
+    color: #0f8a2c;
+}
+
+.badge-logout {
+    background: #fff2e0;
+    color: #b86200;
+}
+
+.admin-guard {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    padding: 24px;
+}
+
+.admin-guard p {
+    color: #626262;
+}
+
+@media (max-width: 480px) {
+    .admin-panel {
+        max-width: 100%;
+        margin: 20px 0 40px;
+        padding: 0 12px;
+    }
+
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .admin-subtitle {
+        font-size: 14px;
+    }
+
+    .admin-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .admin-card {
+        padding: 16px;
+    }
+
+    .admin-card .value {
+        font-size: 24px;
+    }
+
+    .admin-card .label {
+        font-size: 12px;
+    }
+
+    .admin-card .muted {
+        font-size: 12px;
+    }
+
+    .admin-table-head,
+    .admin-table-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 8px 0;
+    }
+
+    .admin-table-head {
+        font-size: 10px;
+    }
+
+    .admin-table-row span {
+        font-size: 12px;
+    }
+
+    .role {
+        padding: 2px 8px;
+        font-size: 11px;
+    }
+
+    .badge {
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+
+    .activity-item {
+        padding: 8px 12px;
+        gap: 12px;
+    }
+
+    .admin-users,
+    .admin-activity {
+        padding: 16px;
+    }
+}
+
+

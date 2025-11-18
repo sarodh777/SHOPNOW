@@ -1,0 +1,299 @@
+/* Payment Modal Container */
+.payment-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.payment-container {
+    background: white;
+    border-radius: 16px;
+    max-width: 600px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 40px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.payment-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    transition: color 0.3s ease;
+}
+
+.payment-close:hover {
+    color: #000;
+}
+
+.payment-container h2 {
+    color: #171717;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.payment-section {
+    margin-bottom: 30px;
+}
+
+.payment-section h3 {
+    color: #374151;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-grid input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-grid input:focus {
+    outline: none;
+    border-color: #ff4141;
+    box-shadow: 0 0 8px rgba(255, 65, 65, 0.1);
+}
+
+.payment-section input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.payment-section input:focus {
+    outline: none;
+    border-color: #ff4141;
+    box-shadow: 0 0 8px rgba(255, 65, 65, 0.1);
+}
+
+/* Payment Methods */
+.payment-methods {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.payment-method-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.payment-method-option input {
+    margin: 0;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.payment-method-option:hover {
+    border-color: #ff4141;
+    background: #fff5f5;
+}
+
+.payment-method-option input:checked + .method-label {
+    color: #ff4141;
+    font-weight: 600;
+}
+
+.method-label {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Card Details */
+.card-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.card-details input {
+    margin-bottom: 0;
+}
+
+/* Order Summary */
+.order-summary {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #efefef;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.summary-item.total {
+    font-size: 18px;
+    font-weight: 600;
+    color: #171717;
+    margin-top: 10px;
+}
+
+.order-summary hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin: 15px 0;
+}
+
+/* Submit Button */
+.payment-submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: #ff4141;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 20px;
+}
+
+.payment-submit-btn:hover:not(:disabled) {
+    background: #e63a3a;
+}
+
+.payment-submit-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .payment-modal {
+        padding: 10px;
+    }
+
+    .payment-container {
+        padding: 24px;
+        max-height: 95vh;
+    }
+
+    .payment-container h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-methods {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-method-option {
+        padding: 12px;
+    }
+
+    .card-details {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-section {
+        margin-bottom: 20px;
+    }
+
+    .payment-section h3 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .payment-submit-btn {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .payment-container {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .payment-container h2 {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+    .payment-close {
+        font-size: 20px;
+    }
+
+    .form-grid input,
+    .payment-section input {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .payment-method-option {
+        padding: 10px;
+    }
+
+    .method-label {
+        font-size: 12px;
+    }
+
+    .summary-item {
+        font-size: 12px;
+    }
+
+    .summary-item.total {
+        font-size: 16px;
+    }
+
+    .payment-submit-btn {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
